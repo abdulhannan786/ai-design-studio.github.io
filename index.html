@@ -1,0 +1,2379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="AI DESIGN STUDIO - Creative digital design studio.">
+
+    <title>AI DESIGN STUDIO</title>
+
+
+    <style>
+
+        /* ==============================
+           BASIC RESET
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* ==============================
+           TOP BAR
+        ============================== */
+
+        .topbar {
+            background: #111118;
+            color: #aaa;
+            font-size: 12px;
+            padding: 7px 6%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .topbar a {
+            color: #aaa;
+            margin-left: 18px;
+        }
+
+
+        /* ==============================
+           HEADER
+        ============================== */
+
+        .header {
+            background: #111118;
+            color: #fff;
+            padding: 15px 6%;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #292936;
+        }
+
+        .logo {
+            color: #00d9ff;
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            white-space: nowrap;
+        }
+
+        .search-box {
+            flex: 1;
+            max-width: 650px;
+            display: flex;
+            background: #fff;
+            border-radius: 5px;
+            overflow: hidden;
+            height: 44px;
+        }
+
+        .search-box input {
+            flex: 1;
+            border: 0;
+            outline: 0;
+            padding: 0 15px;
+            font-size: 14px;
+        }
+
+        .search-box button {
+            width: 55px;
+            border: 0;
+            background: #00d9ff;
+            color: #000;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .header-links {
+            margin-left: auto;
+            display: flex;
+            gap: 18px;
+        }
+
+        .header-links a {
+            color: #fff;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .header-links a:hover {
+            color: #00d9ff;
+        }
+
+
+        /* ==============================
+           HERO SECTION
+        ============================== */
+
+        .hero {
+            background:
+                radial-gradient(
+                    circle at 80% 30%,
+                    rgba(0, 217, 255, .2),
+                    transparent 35%
+                ),
+                linear-gradient(
+                    135deg,
+                    #0b0b0f,
+                    #111827
+                );
+
+            color: #fff;
+            min-height: 440px;
+            padding: 70px 8%;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .hero-tag {
+            color: #00d9ff;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 78px);
+            line-height: 1;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: #00d9ff;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 650px;
+            line-height: 1.7;
+            font-size: 17px;
+            margin-bottom: 28px;
+        }
+
+
+        /* ==============================
+           BUTTONS
+        ============================== */
+
+        .btn {
+            display: inline-block;
+            background: #00d9ff;
+            color: #000;
+            padding: 13px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-right: 8px;
+            transition: .25s;
+        }
+
+        .btn:hover {
+            background: #fff;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #fff;
+            border: 1px solid #00d9ff;
+        }
+
+        .btn-outline:hover {
+            background: #00d9ff;
+            color: #000;
+        }
+
+
+        /* ==============================
+           GENERAL SECTIONS
+        ============================== */
+
+        .section {
+            padding: 70px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+
+        .section-title h2 span {
+            color: #00a9c7;
+        }
+
+        .section-title p {
+            color: #777;
+        }
+
+        .features,
+        .categories,
+        .contact {
+            background: #fff;
+        }
+
+
+        /* ==============================
+           FEATURES
+        ============================== */
+
+        .feature-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .feature-card {
+            border: 1px solid #e2e2e2;
+            border-radius: 8px;
+            padding: 25px 18px;
+            text-align: center;
+            transition: .25s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #00d9ff;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+        }
+
+        .feature-icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .feature-card p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+
+        /* ==============================
+           SHOP
+        ============================== */
+
+        .shop {
+            background: #f5f5f5;
+        }
+
+        .shop-info {
+            text-align: center;
+            color: #777;
+            margin: -15px auto 30px;
+        }
+
+        .product-grid {
+            max-width: 1300px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 7px;
+            overflow: hidden;
+            border: 1px solid #e3e3e3;
+            transition: .25s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, .1);
+            border-color: #00d9ff;
+        }
+
+        .product-image {
+            height: 220px;
+            background: #e9e9e9;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: .35s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .product-content {
+            padding: 16px;
+        }
+
+        .product-category {
+            color: #00a9c7;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        .product-content h3 {
+            font-size: 18px;
+            margin-bottom: 7px;
+        }
+
+        .product-content p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.45;
+            min-height: 38px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 13px;
+        }
+
+
+        /* ==============================
+           ORDER / CONTACT BUTTONS
+        ============================== */
+
+        .order-btn,
+        .contact-btn,
+        .search-view-btn {
+            display: inline-block;
+            background: #00d9ff;
+            color: #000;
+            padding: 10px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .order-btn:hover,
+        .contact-btn:hover,
+        .search-view-btn:hover {
+            background: #111;
+            color: #fff;
+        }
+
+
+        /* ==============================
+           CATEGORIES
+        ============================== */
+
+        .category-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .category-btn {
+            border: 1px solid #ddd;
+            background: #f8f8f8;
+            color: #222;
+            padding: 13px 21px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .25s;
+        }
+
+        .category-btn:hover {
+            background: #00d9ff;
+            border-color: #00d9ff;
+            transform: translateY(-2px);
+        }
+
+
+        /* ==============================
+           FEATURED DESIGNS
+        ============================== */
+
+        .featured {
+            background: #111118;
+            color: #fff;
+        }
+
+        .featured .section-title p {
+            color: #888;
+        }
+
+        .featured-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .featured-card {
+            background: #15151d;
+            border: 1px solid #292936;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .featured-card:hover {
+            border-color: #00d9ff;
+        }
+
+        .featured-image {
+            height: 230px;
+            overflow: hidden;
+            background: #20202a;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .featured-content {
+            padding: 18px;
+        }
+
+        .featured-content h3 {
+            margin-bottom: 7px;
+        }
+
+        .featured-content p {
+            color: #888;
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        .featured-price {
+            color: #00d9ff;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 13px;
+        }
+
+
+        /* ==============================
+           SEARCH RESULTS
+        ============================== */
+
+        .search-results {
+            display: none;
+            background: #f5f5f5;
+            padding: 55px 6% 70px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .search-results.active {
+            display: block;
+        }
+
+        .search-result-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .search-result-title h2 {
+            font-size: 34px;
+            margin-bottom: 7px;
+        }
+
+        .search-result-title h2 span {
+            color: #00a9c7;
+        }
+
+        .search-result-title p {
+            color: #777;
+        }
+
+        .search-results-grid {
+            max-width: 1300px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .search-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            overflow: hidden;
+        }
+
+        .search-card-image {
+            height: 220px;
+            background: #eee;
+        }
+
+        .search-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .search-card-content {
+            padding: 16px;
+        }
+
+        .search-card-category {
+            color: #00a9c7;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .search-card h3 {
+            font-size: 17px;
+            margin-bottom: 7px;
+        }
+
+        .search-card p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 13px;
+        }
+
+        .no-results {
+            display: none;
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        .no-results-icon {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .no-results p {
+            color: #777;
+        }
+
+
+        /* ==============================
+           CONTACT
+        ============================== */
+
+        .contact-grid {
+            max-width: 850px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .contact-card {
+            background: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .contact-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .contact-card p {
+            color: #777;
+            margin-bottom: 18px;
+        }
+
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        .footer {
+            background: #08080c;
+            color: #fff;
+            text-align: center;
+            padding: 45px 6% 25px;
+        }
+
+        .footer-logo {
+            color: #00d9ff;
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+        }
+
+        .footer p {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin: 25px 0 18px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            color: #aaa;
+            font-size: 13px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: #00d9ff;
+        }
+
+        .footer-social {
+            margin-bottom: 25px;
+        }
+
+        .footer-social a {
+            margin: 0 10px;
+        }
+
+        .footer-line {
+            height: 1px;
+            background: #292936;
+            margin-bottom: 18px;
+        }
+
+
+        /* ==============================
+           TABLET RESPONSIVE
+        ============================== */
+
+        @media (max-width: 1100px) {
+
+            .header {
+                flex-wrap: wrap;
+            }
+
+            .header-links {
+                width: 100%;
+                justify-content: center;
+                order: 3;
+            }
+
+            .feature-grid,
+            .product-grid,
+            .search-results-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .featured-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+
+        /* ==============================
+           MOBILE RESPONSIVE
+        ============================== */
+
+        @media (max-width: 650px) {
+
+            .topbar {
+                display: none;
+            }
+
+            .header {
+                padding: 13px 5%;
+                gap: 12px;
+            }
+
+            .logo {
+                width: 100%;
+                text-align: center;
+            }
+
+            .search-box {
+                width: 100%;
+                max-width: none;
+            }
+
+            .header-links {
+                gap: 12px;
+                overflow-x: auto;
+            }
+
+            .header-links a {
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 60px 6%;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 46px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .section {
+                padding: 55px 5%;
+            }
+
+            .feature-grid,
+            .product-grid,
+            .featured-grid,
+            .search-results-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2,
+            .search-result-title h2 {
+                font-size: 29px;
+            }
+
+            .btn {
+                margin-bottom: 8px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         TOP BAR
+    ========================================== -->
+
+    <div class="topbar">
+
+        <div>
+            Creative Digital Design Studio
+        </div>
+
+        <div>
+            <a href="#contact">Contact Us</a>
+            <a href="#shop">Shop</a>
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+
+    <header class="header">
+
+        <a href="#home" class="logo">
+            AI DESIGN STUDIO
+        </a>
+
+        <div class="search-box">
+
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Search designs..."
+                autocomplete="off"
+            >
+
+            <button
+                id="searchButton"
+                type="button"
+            >
+                🔍
+            </button>
+
+        </div>
+
+        <nav class="header-links">
+
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#new-arrivals">New Arrivals</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================================
+         SEARCH RESULTS
+    ========================================== -->
+
+    <section
+        id="searchResults"
+        class="search-results"
+    >
+
+        <div class="search-result-title">
+
+            <h2>
+                Search <span>Results</span>
+            </h2>
+
+            <p id="searchResultText">
+                Search results will appear here.
+            </p>
+
+        </div>
+
+
+        <div
+            id="searchResultsGrid"
+            class="search-results-grid"
+        ></div>
+
+
+        <div
+            id="noResults"
+            class="no-results"
+        >
+
+            <div class="no-results-icon">
+                🔍
+            </div>
+
+            <h3>
+                No designs found
+            </h3>
+
+            <p>
+                Try searching for poster, CV, wallpaper,
+                presentation, assignment or social media.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         HERO SECTION
+    ========================================== -->
+
+    <section
+        id="home"
+        class="hero"
+    >
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                CREATIVE DIGITAL DESIGN STUDIO
+            </div>
+
+            <h1>
+                Designs That
+                <span>Make You Stand Out.</span>
+            </h1>
+
+            <p>
+                Professional assignments, presentations, CVs,
+                creative posters, custom wallpapers and digital
+                designs created specially according to your needs.
+            </p>
+
+            <a href="#shop" class="btn">
+                SHOP NOW
+            </a>
+
+            <a href="#categories" class="btn btn-outline">
+                EXPLORE DESIGNS
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         WHY CHOOSE AI DESIGN STUDIO
+    ========================================== -->
+
+    <section class="section features">
+
+        <div class="section-title">
+
+            <h2>
+                Why Choose
+                <span>AI DESIGN STUDIO?</span>
+            </h2>
+
+            <p>
+                Creative designs made with quality,
+                style and attention to detail.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+
+            <!-- Feature 1 -->
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🎨
+                </div>
+
+                <h3>
+                    Creative Designs
+                </h3>
+
+                <p>
+                    Unique and modern designs created
+                    to make your content stand out.
+                </p>
+
+            </div>
+
+
+            <!-- Feature 2 -->
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ⚡
+                </div>
+
+                <h3>
+                    Fast Delivery
+                </h3>
+
+                <p>
+                    Get your requested designs quickly
+                    without compromising quality.
+                </p>
+
+            </div>
+
+
+            <!-- Feature 3 -->
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    💎
+                </div>
+
+                <h3>
+                    Professional Quality
+                </h3>
+
+                <p>
+                    Clean, attractive and professional
+                    designs for personal and business use.
+                </p>
+
+            </div>
+
+
+            <!-- Feature 4 -->
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ✨
+                </div>
+
+                <h3>
+                    Custom Designs
+                </h3>
+
+                <p>
+                    Tell us what you need and we will create
+                    a design according to your requirements.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SHOP SECTION
+    ========================================== -->
+
+    <section
+        id="shop"
+        class="section shop"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Shop
+            </h2>
+
+            <p>
+                Explore our collection of creative digital designs.
+            </p>
+
+        </div>
+
+
+        <p class="shop-info">
+            Choose from our growing collection
+            of professional designs.
+        </p>
+
+
+        <div class="product-grid">
+
+
+            <!-- =====================================
+                 PRODUCT 1 - CREATIVE POSTER
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Creative Poster.jfif"
+                        alt="Creative Poster"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Creative Poster
+                    </div>
+
+                    <h3>
+                        Creative Poster
+                    </h3>
+
+                    <p>
+                        Modern and attractive poster design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 400+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Creative%20Poster."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT 2 - CV / RESUME
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/CV Resume.jfif"
+                        alt="CV Resume"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        CV / Resume
+                    </div>
+
+                    <h3>
+                        CV / Resume
+                    </h3>
+
+                    <p>
+                        Clean and professional CV design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 700+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT 3 - PRESENTATION
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Presentation.jfif"
+                        alt="Presentation"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Presentation
+                    </div>
+
+                    <h3>
+                        Presentation
+                    </h3>
+
+                    <p>
+                        Professional and modern presentation design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 800+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Presentation%20Design."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT 4 - ASSIGNMENT
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Assignment Design.jfif"
+                        alt="Assignment Design"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Assignments
+                    </div>
+
+                    <h3>
+                        Assignment Design
+                    </h3>
+
+                    <p>
+                        Clean and professional assignment design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 500+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Assignment%20Design."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT 5 - CUSTOM WALLPAPER
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Custom Wallpaper.jfif"
+                        alt="Custom Wallpaper"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Custom Wallpaper
+                    </div>
+
+                    <h3>
+                        Custom Wallpaper
+                    </h3>
+
+                    <p>
+                        Personalized wallpaper design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 250+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Custom%20Wallpaper."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 PRODUCT 6 - SOCIAL MEDIA POST
+            ====================================== -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Social Media Post.jfif"
+                        alt="Social Media Post"
+                    >
+
+                </div>
+
+
+                <div class="product-content">
+
+                    <div class="product-category">
+                        Social Media
+                    </div>
+
+                    <h3>
+                        Social Media Post
+                    </h3>
+
+                    <p>
+                        Modern and creative social media
+                        graphic design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 400+
+                    </div>
+
+                    <a
+                        class="order-btn"
+                        target="_blank"
+                        href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Social%20Media%20Post."
+                    >
+                        ORDER NOW
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CATEGORIES SECTION
+    ========================================== -->
+
+    <section
+        id="categories"
+        class="section categories"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Categories
+            </h2>
+
+            <p>
+                Explore our designs by category.
+            </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('all.html','_blank')"
+            >
+                ALL
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('assignment.html','_blank')"
+            >
+                ASSIGNMENTS
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('cv.html','_blank')"
+            >
+                CV / RESUME
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('presentation.html','_blank')"
+            >
+                PRESENTATION
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('poster.html','_blank')"
+            >
+                CREATIVE POSTER
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('wallpaper.html','_blank')"
+            >
+                CUSTOM WALLPAPER
+            </button>
+
+
+            <button
+                class="category-btn"
+                onclick="window.open('social.html','_blank')"
+            >
+                SOCIAL MEDIA POST
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         NEW ARRIVALS / FEATURED DESIGNS
+    ========================================== -->
+
+    <section
+        id="new-arrivals"
+        class="section featured"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Featured Designs
+            </h2>
+
+            <p>
+                Explore our latest and most popular creative designs.
+            </p>
+
+        </div>
+
+
+        <div class="featured-grid">
+
+
+            <!-- Featured Assignment -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/assignment.jfif"
+                        alt="Assignment Design"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        Assignment Design
+                    </h3>
+
+                    <p>
+                        Clean, creative and professional assignment design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 500+
+                    </div>
+
+                    <a
+                        href="assignment.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Featured CV -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/CV.jfif"
+                        alt="CV Resume Design"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        CV / Resume
+                    </h3>
+
+                    <p>
+                        Modern and professional CV / resume design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 700+
+                    </div>
+
+                    <a
+                        href="cv.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Featured Presentation -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/presentation.jfif"
+                        alt="Presentation"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        Presentation
+                    </h3>
+
+                    <p>
+                        Professional and attractive presentation design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 800+
+                    </div>
+
+                    <a
+                        href="presentation.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Featured Poster -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/poster.jfif"
+                        alt="Creative Poster"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        Creative Poster
+                    </h3>
+
+                    <p>
+                        Eye-catching and modern poster design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 400+
+                    </div>
+
+                    <a
+                        href="poster.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Featured Wallpaper -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/custom wallpaper.jfif"
+                        alt="Custom Wallpaper"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        Custom Wallpaper
+                    </h3>
+
+                    <p>
+                        Personalized wallpaper design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 250+
+                    </div>
+
+                    <a
+                        href="wallpaper.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Featured Social Media -->
+
+            <div class="featured-card">
+
+                <div class="featured-image">
+
+                    <img
+                        src="images 1/social media post.jfif"
+                        alt="Social Media Post"
+                    >
+
+                </div>
+
+                <div class="featured-content">
+
+                    <h3>
+                        Social Media Post
+                    </h3>
+
+                    <p>
+                        Modern and creative social media
+                        graphic design.
+                    </p>
+
+                    <div class="featured-price">
+                        Rs. 400+
+                    </div>
+
+                    <a
+                        href="social.html"
+                        class="btn"
+                    >
+                        VIEW SHOP
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CONTACT SECTION
+    ========================================== -->
+
+    <section
+        id="contact"
+        class="section contact"
+    >
+
+        <div class="section-title">
+
+            <h2>
+                Contact <span>Us</span>
+            </h2>
+
+            <p>
+                Have a question or want to order a design?
+                Get in touch with us.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <!-- WhatsApp -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    💬
+                </div>
+
+                <h3>
+                    WhatsApp
+                </h3>
+
+                <p>
+                    +92 321 6374069
+                </p>
+
+                <a
+                    class="contact-btn"
+                    target="_blank"
+                    href="https://wa.me/923216374069"
+                >
+                    CHAT ON WHATSAPP
+                </a>
+
+            </div>
+
+
+            <!-- Instagram -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    📸
+                </div>
+
+                <h3>
+                    Instagram
+                </h3>
+
+                <p>
+                    @ai.services.pk
+                </p>
+
+                <a
+                    class="contact-btn"
+                    target="_blank"
+                    href="https://instagram.com/ai.services.pk"
+                >
+                    VISIT INSTAGRAM
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            AI DESIGN STUDIO
+        </div>
+
+        <p>
+            Creative Digital Design Studio
+        </p>
+
+
+        <div class="footer-links">
+
+            <a href="#home">
+                Home
+            </a>
+
+            <a href="#shop">
+                Shop
+            </a>
+
+            <a href="#categories">
+                Categories
+            </a>
+
+            <a href="#new-arrivals">
+                New Arrivals
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div class="footer-social">
+
+            <a
+                target="_blank"
+                href="https://wa.me/923216374069"
+            >
+                WhatsApp
+            </a>
+
+            <a
+                target="_blank"
+                href="https://instagram.com/ai.services.pk"
+            >
+                Instagram
+            </a>
+
+        </div>
+
+
+        <div class="footer-line"></div>
+
+
+        <p>
+            © 2026 AI DESIGN STUDIO. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- =========================================
+         SEARCH JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* =====================================
+               SEARCH ELEMENTS
+            ====================================== */
+
+            const input =
+                document.getElementById("searchInput");
+
+            const button =
+                document.getElementById("searchButton");
+
+            const resultsBox =
+                document.getElementById("searchResults");
+
+            const grid =
+                document.getElementById("searchResultsGrid");
+
+            const count =
+                document.getElementById("searchResultText");
+
+            const none =
+                document.getElementById("noResults");
+
+
+            /* =====================================
+               DESIGN DATABASE
+
+               ADD NEW SEARCHABLE PRODUCTS HERE
+            ====================================== */
+
+            const designs = [
+
+
+                /* ==============================
+                   CREATIVE POSTERS
+                ============================== */
+
+                [
+                    "Creative Poster 1",
+                    "Modern promotional poster design.",
+                    "Creative Posters",
+                    "poster creative promotional modern design",
+                    "images/poster-1.jfif",
+                    "poster.html"
+                ],
+
+                [
+                    "Creative Poster 2",
+                    "Premium luxury promotional poster.",
+                    "Creative Posters",
+                    "poster creative luxury premium promotional",
+                    "images/poster-2.jfif",
+                    "poster.html"
+                ],
+
+                [
+                    "Creative Poster 3",
+                    "Vibrant and creative poster design.",
+                    "Creative Posters",
+                    "poster creative vibrant colorful design",
+                    "images/poster-3.jfif",
+                    "poster.html"
+                ],
+
+                [
+                    "Creative Poster 4",
+                    "Minimal professional poster design.",
+                    "Creative Posters",
+                    "poster creative minimal professional",
+                    "images/poster-4.jfif",
+                    "poster.html"
+                ],
+
+
+                /* ==============================
+                   ASSIGNMENTS
+                ============================== */
+
+                [
+                    "Assignment Design 1",
+                    "Clean and professional assignment design.",
+                    "Assignment Designs",
+                    "assignment student academic clean professional",
+                    "images/assignment-1.jfif",
+                    "assignment.html"
+                ],
+
+                [
+                    "Assignment Design 2",
+                    "Creative and attractive assignment design.",
+                    "Assignment Designs",
+                    "assignment student creative attractive",
+                    "images/assignment-2.jfif",
+                    "assignment.html"
+                ],
+
+                [
+                    "Assignment Design 3",
+                    "Modern assignment design for students.",
+                    "Assignment Designs",
+                    "assignment student modern academic",
+                    "images/assignment-3.jfif",
+                    "assignment.html"
+                ],
+
+                [
+                    "Assignment Design 4",
+                    "Stylish and professional assignment design.",
+                    "Assignment Designs",
+                    "assignment stylish professional student",
+                    "images/assignment-4.jfif",
+                    "assignment.html"
+                ],
+
+
+                /* ==============================
+                   CV / RESUME
+                ============================== */
+
+                [
+                    "CV / Resume Design 1",
+                    "Modern and professional CV design.",
+                    "CV / Resume",
+                    "cv resume curriculum vitae modern professional job",
+                    "images/cv-1.jfif",
+                    "cv.html"
+                ],
+
+                [
+                    "CV / Resume Design 2",
+                    "Clean and attractive resume design.",
+                    "CV / Resume",
+                    "cv resume clean attractive job",
+                    "images/cv-2.jfif",
+                    "cv.html"
+                ],
+
+                [
+                    "CV / Resume Design 3",
+                    "Creative and professional resume design.",
+                    "CV / Resume",
+                    "cv resume creative professional job",
+                    "images/cv-3.jfif",
+                    "cv.html"
+                ],
+
+                [
+                    "CV / Resume Design 4",
+                    "Minimal and premium CV design.",
+                    "CV / Resume",
+                    "cv resume minimal premium professional",
+                    "images/cv-4.jfif",
+                    "cv.html"
+                ],
+
+
+                /* ==============================
+                   PRESENTATIONS
+                ============================== */
+
+                [
+                    "Presentation Design 1",
+                    "Modern and professional presentation design.",
+                    "Presentation Designs",
+                    "presentation powerpoint ppt modern professional business academic",
+                    "images/presentation-1.jfif",
+                    "presentation.html"
+                ],
+
+                [
+                    "Presentation Design 2",
+                    "Clean and attractive presentation design.",
+                    "Presentation Designs",
+                    "presentation powerpoint ppt clean attractive",
+                    "images/presentation-2.jfif",
+                    "presentation.html"
+                ],
+
+                [
+                    "Presentation Design 3",
+                    "Creative and modern presentation design.",
+                    "Presentation Designs",
+                    "presentation powerpoint ppt creative modern",
+                    "images/presentation-3.jfif",
+                    "presentation.html"
+                ],
+
+                [
+                    "Presentation Design 4",
+                    "Premium academic and business presentation design.",
+                    "Presentation Designs",
+                    "presentation powerpoint ppt premium academic business",
+                    "images/presentation-4.jfif",
+                    "presentation.html"
+                ],
+
+
+                /* ==============================
+                   CUSTOM WALLPAPERS
+                ============================== */
+
+                [
+                    "Cyberpunk Wallpaper",
+                    "Futuristic neon wallpaper for your screen.",
+                    "Custom Wallpapers",
+                    "wallpaper cyberpunk neon futuristic gaming",
+                    "images/wallpaper-1.jfif",
+                    "wallpaper.html"
+                ],
+
+                [
+                    "Luxury Black & Gold",
+                    "Premium luxury wallpaper with an elegant style.",
+                    "Custom Wallpapers",
+                    "wallpaper luxury black gold premium elegant",
+                    "images/wallpaper-2.jfif",
+                    "wallpaper.html"
+                ],
+
+                [
+                    "Futuristic Blue",
+                    "Modern blue abstract wallpaper for your device.",
+                    "Custom Wallpapers",
+                    "wallpaper blue futuristic abstract modern",
+                    "images/wallpaper-3.jfif",
+                    "wallpaper.html"
+                ],
+
+                [
+                    "Dark Galaxy",
+                    "Premium cosmic wallpaper with a dark aesthetic.",
+                    "Custom Wallpapers",
+                    "wallpaper galaxy dark cosmic space premium",
+                    "images/wallpaper-4.jfif",
+                    "wallpaper.html"
+                ],
+
+
+                /* ==============================
+                   SOCIAL MEDIA POSTS
+                ============================== */
+
+                [
+                    "Social Media Post 1",
+                    "Professional promotional social media design.",
+                    "Social Media Posts",
+                    "social media instagram facebook post promotional marketing",
+                    "images/social-1.jfif",
+                    "social.html"
+                ],
+
+                [
+                    "Social Media Post 2",
+                    "Modern business social media design.",
+                    "Social Media Posts",
+                    "social media instagram facebook business modern marketing",
+                    "images/social-2.jfif",
+                    "social.html"
+                ],
+
+                [
+                    "Social Media Post 3",
+                    "Creative and vibrant social media graphic.",
+                    "Social Media Posts",
+                    "social media instagram facebook creative vibrant graphic",
+                    "images/social-3.jfif",
+                    "social.html"
+                ],
+
+                [
+                    "Social Media Post 4",
+                    "Minimal premium social media design.",
+                    "Social Media Posts",
+                    "social media instagram facebook minimal premium",
+                    "images/social-4.jfif",
+                    "social.html"
+                ]
+
+            ];
+
+
+            /* =====================================
+               SEARCH FUNCTION
+            ====================================== */
+
+            function search() {
+
+                const q =
+                    input.value.toLowerCase().trim();
+
+
+                /* Empty search */
+
+                if (!q) {
+
+                    resultsBox.classList.remove("active");
+
+                    grid.innerHTML = "";
+
+                    none.style.display = "none";
+
+                    return;
+                }
+
+
+                /* Find matching designs */
+
+                const found = designs.filter(function (design) {
+
+                    return (
+                        design[0] +
+                        " " +
+                        design[1] +
+                        " " +
+                        design[2] +
+                        " " +
+                        design[3]
+                    )
+                        .toLowerCase()
+                        .includes(q);
+
+                });
+
+
+                /* Show search results */
+
+                resultsBox.classList.add("active");
+
+                grid.innerHTML = "";
+
+
+                /* Result count */
+
+                count.textContent =
+                    found.length +
+                    (
+                        found.length === 1
+                            ? " design found"
+                            : " designs found"
+                    );
+
+
+                /* No results */
+
+                if (!found.length) {
+
+                    none.style.display = "block";
+
+                    resultsBox.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
+                    return;
+                }
+
+
+                /* Results found */
+
+                none.style.display = "none";
+
+
+                /* Create result cards */
+
+                found.forEach(function (design) {
+
+                    const card =
+                        document.createElement("div");
+
+                    card.className =
+                        "search-card";
+
+
+                    card.innerHTML = `
+
+                        <div class="search-card-image">
+
+                            <img
+                                src="${design[4]}"
+                                alt="${design[0]}"
+                            >
+
+                        </div>
+
+
+                        <div class="search-card-content">
+
+                            <div class="search-card-category">
+                                ${design[2]}
+                            </div>
+
+                            <h3>
+                                ${design[0]}
+                            </h3>
+
+                            <p>
+                                ${design[1]}
+                            </p>
+
+                            <a
+                                href="${design[5]}"
+                                class="search-view-btn"
+                            >
+                                VIEW DESIGN
+                            </a>
+
+                        </div>
+
+                    `;
+
+
+                    grid.appendChild(card);
+
+                });
+
+
+                /* Scroll to results */
+
+                resultsBox.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+
+
+            /* =====================================
+               SEARCH EVENTS
+            ====================================== */
+
+            input.addEventListener(
+                "input",
+                search
+            );
+
+
+            button.addEventListener(
+                "click",
+                search
+            );
+
+
+            /* =====================================
+               KEYBOARD CONTROLS
+            ====================================== */
+
+            input.addEventListener(
+                "keydown",
+                function (e) {
+
+                    /* ENTER = SEARCH */
+
+                    if (e.key === "Enter") {
+
+                        e.preventDefault();
+
+                        search();
+
+                    }
+
+
+                    /* ESCAPE = CLEAR SEARCH */
+
+                    if (e.key === "Escape") {
+
+                        input.value = "";
+
+                        resultsBox.classList.remove(
+                            "active"
+                        );
+
+                        grid.innerHTML = "";
+
+                        none.style.display = "none";
+
+                    }
+
+                }
+            );
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

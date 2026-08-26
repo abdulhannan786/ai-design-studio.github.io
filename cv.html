@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CV / Resume - AI DESIGN STUDIO</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0b0f;
+            color: white;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #111118;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #292936;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00d9ff;
+            letter-spacing: 2px;
+        }
+
+        .back-btn {
+            color: white;
+            text-decoration: none;
+            border: 1px solid #00d9ff;
+            padding: 10px 18px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #00d9ff;
+            color: #000;
+        }
+
+
+        /* PAGE TITLE */
+
+        .page-title {
+            text-align: center;
+            padding: 70px 20px 45px;
+        }
+
+        .page-title h1 {
+            font-size: 45px;
+            margin-bottom: 12px;
+        }
+
+        .page-title h1 span {
+            color: #00d9ff;
+        }
+
+        .page-title p {
+            color: #888;
+            font-size: 16px;
+        }
+
+
+        /* PRODUCTS */
+
+        .products {
+            padding: 20px 8% 90px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            max-width: 1300px;
+            margin: auto;
+        }
+
+
+        /* CARD */
+
+        .product-card {
+            background: #15151d;
+            border: 1px solid #292936;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: #00d9ff;
+            box-shadow: 0 10px 30px rgba(0, 217, 255, 0.08);
+        }
+
+
+        /* IMAGE */
+
+        .product-image {
+            height: 250px;
+            overflow: hidden;
+            background: #20202a;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+
+
+        /* CONTENT */
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-content h3 {
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .product-content p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #00d9ff;
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+
+        /* BUTTON */
+
+        .order-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #00d9ff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background: white;
+        }
+
+
+        /* TABLET */
+
+        @media (max-width: 1000px) {
+
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 550px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .page-title h1 {
+                font-size: 34px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            AI DESIGN STUDIO
+        </div>
+
+        <a href="index.html" class="back-btn">
+            ← BACK HOME
+        </a>
+
+    </header>
+
+
+    <!-- PAGE TITLE -->
+
+    <section class="page-title">
+
+        <h1>
+            CV / <span>Resume Designs</span>
+        </h1>
+
+        <p>
+            Explore our modern and professional CV & resume designs.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="products">
+
+        <div class="product-grid">
+
+
+            <!-- CV 1 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/cv-1.jfif"
+                        alt="CV Resume Design 1"
+                    >
+
+                </div>
+
+                <div class="product-content">
+
+                    <h3>
+                        CV / Resume Design 1
+                    </h3>
+
+                    <p>
+                        Modern and professional CV design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 700+
+                    </div>
+
+                    <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%20Design%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CV 2 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/cv-2.jfif"
+                        alt="CV Resume Design 2"
+                    >
+
+                </div>
+
+                <div class="product-content">
+
+                    <h3>
+                        CV / Resume Design 2
+                    </h3>
+
+                    <p>
+                        Clean and attractive resume design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 800+
+                    </div>
+
+                    <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%20Design%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CV 3 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/cv-3.jfif"
+                        alt="CV Resume Design 3"
+                    >
+
+                </div>
+
+                <div class="product-content">
+
+                    <h3>
+                        CV / Resume Design 3
+                    </h3>
+
+                    <p>
+                        Creative and professional resume design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 900+
+                    </div>
+
+                    <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%20Design%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CV 4 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/cv-4.jfif"
+                        alt="CV Resume Design 4"
+                    >
+
+                </div>
+
+                <div class="product-content">
+
+                    <h3>
+                        CV / Resume Design 4
+                    </h3>
+
+                    <p>
+                        Minimal and premium CV design.
+                    </p>
+
+                    <div class="price">
+                        Rs. 1000+
+                    </div>
+
+                    <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%20Design%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>

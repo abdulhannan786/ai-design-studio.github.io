@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>All Designs - AI DESIGN STUDIO</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b0b0f;
+            color: white;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #111118;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #292936;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00d9ff;
+            letter-spacing: 2px;
+        }
+
+        .back-btn {
+            color: white;
+            text-decoration: none;
+            border: 1px solid #00d9ff;
+            padding: 10px 18px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #00d9ff;
+            color: #000;
+        }
+
+        /* PAGE TITLE */
+
+        .page-title {
+            text-align: center;
+            padding: 70px 20px 45px;
+        }
+
+        .page-title h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .page-title h1 span {
+            color: #00d9ff;
+        }
+
+        .page-title p {
+            color: #888;
+            font-size: 16px;
+        }
+
+        /* CATEGORY TITLE */
+
+        .category-section {
+            padding: 40px 7% 60px;
+        }
+
+        .category-title {
+            max-width: 1300px;
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .category-title h2 {
+            font-size: 28px;
+        }
+
+        .category-title h2 span {
+            color: #00d9ff;
+        }
+
+        .category-title a {
+            color: #00d9ff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* PRODUCTS */
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            max-width: 1300px;
+            margin: auto;
+        }
+
+        /* CARD */
+
+        .product-card {
+            background: #15151d;
+            border: 1px solid #292936;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: #00d9ff;
+            box-shadow: 0 10px 30px rgba(0, 217, 255, 0.08);
+        }
+
+        /* IMAGE */
+
+        .product-image {
+            height: 240px;
+            overflow: hidden;
+            background: #20202a;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        /* CONTENT */
+
+        .product-content {
+            padding: 20px;
+        }
+
+        .product-content h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .product-content p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #00d9ff;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* BUTTON */
+
+        .order-btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #00d9ff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background: white;
+        }
+
+        /* DIVIDER */
+
+        .divider {
+            max-width: 1300px;
+            height: 1px;
+            background: #292936;
+            margin: 20px auto 0;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 1000px) {
+
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 550px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .page-title h1 {
+                font-size: 35px;
+            }
+
+            .category-title {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="logo">
+        AI DESIGN STUDIO
+    </div>
+
+    <a href="index.html" class="back-btn">
+        ← BACK HOME
+    </a>
+
+</header>
+
+
+<!-- =========================
+     PAGE TITLE
+========================= -->
+
+<section class="page-title">
+
+    <h1>
+        All <span>Designs</span>
+    </h1>
+
+    <p>
+        Explore our complete collection of creative digital designs.
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     ASSIGNMENTS
+===================================================== -->
+
+<section class="category-section" id="assignments">
+
+    <div class="category-title">
+
+        <h2>
+            <span>Assignment</span> Designs
+        </h2>
+
+        <a href="assignment.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- Assignment 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/assignment-1.jfif"
+                    alt="Assignment Design 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Assignment Design 1</h3>
+
+                <p>Clean and professional assignment design.</p>
+
+                <div class="price">Rs. 500+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Assignment%20Design%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Assignment 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/assignment-2.jfif"
+                    alt="Assignment Design 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Assignment Design 2</h3>
+
+                <p>Modern academic assignment design.</p>
+
+                <div class="price">Rs. 500+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Assignment%20Design%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Assignment 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/assignment-3.jfif"
+                    alt="Assignment Design 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Assignment Design 3</h3>
+
+                <p>Creative and attractive assignment design.</p>
+
+                <div class="price">Rs. 600+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Assignment%20Design%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>                
+
+            </div>
+
+        </div>
+
+
+        <!-- Assignment 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/assignment-4.jfif"
+                    alt="Assignment Design 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Assignment Design 4</h3>
+
+                <p>Premium professional assignment design.</p>
+
+                <div class="price">Rs. 700+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Assignment%20Design%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CV / RESUME
+===================================================== -->
+
+<section class="category-section" id="cv">
+
+    <div class="category-title">
+
+        <h2>
+            <span>CV / Resume</span> Designs
+        </h2>
+
+        <a href="cv.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- CV 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/cv-1.jfif"
+                    alt="CV Resume Design 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>CV / Resume 1</h3>
+
+                <p>Modern professional CV design.</p>
+
+                <div class="price">Rs. 700+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CV 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/cv-2.jfif"
+                    alt="CV Resume Design 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>CV / Resume 2</h3>
+
+                <p>Clean and elegant resume design.</p>
+
+                <div class="price">Rs. 750+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CV 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/cv-3.jfif"
+                    alt="CV Resume Design 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>CV / Resume 3</h3>
+
+                <p>Creative and modern resume design.</p>
+
+                <div class="price">Rs. 800+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CV 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/cv-4.jfif"
+                    alt="CV Resume Design 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>CV / Resume 4</h3>
+
+                <p>Premium professional CV design.</p>
+
+                <div class="price">Rs. 900+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20CV%20%2F%20Resume%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRESENTATIONS
+===================================================== -->
+
+<section class="category-section" id="presentations">
+
+    <div class="category-title">
+
+        <h2>
+            <span>Presentation</span> Designs
+        </h2>
+
+        <a href="presentation.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- Presentation 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/presentation-1.jfif"
+                    alt="Presentation Design 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Presentation 1</h3>
+
+                <p>Modern professional presentation.</p>
+
+                <div class="price">Rs. 800+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Presentation%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>                
+
+            </div>
+
+        </div>
+
+
+        <!-- Presentation 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/presentation-2.jfif"
+                    alt="Presentation Design 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Presentation 2</h3>
+
+                <p>Clean and attractive presentation.</p>
+
+                <div class="price">Rs. 900+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Presentation%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Presentation 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/presentation-3.jfif"
+                    alt="Presentation Design 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Presentation 3</h3>
+
+                <p>Creative modern presentation.</p>
+
+                <div class="price">Rs. 1000+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Presentation%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Presentation 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/presentation-4.jfif"
+                    alt="Presentation Design 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Presentation 4</h3>
+
+                <p>Premium academic presentation.</p>
+
+                <div class="price">Rs. 1200+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Presentation%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CREATIVE POSTERS
+===================================================== -->
+
+<section class="category-section" id="posters">
+
+    <div class="category-title">
+
+        <h2>
+            <span>Creative Poster</span> Designs
+        </h2>
+
+        <a href="poster.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- Poster 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/poster-1.jfif"
+                    alt="Creative Poster 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Creative Poster 1</h3>
+
+                <p>Modern promotional poster design.</p>
+
+                <div class="price">Rs. 400+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Creative%20Poster%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Poster 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/poster-2.jfif"
+                    alt="Creative Poster 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Creative Poster 2</h3>
+
+                <p>Premium luxury poster design.</p>
+
+                <div class="price">Rs. 500+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Creative%20Poster%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Poster 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/poster-3.jfif"
+                    alt="Creative Poster 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Creative Poster 3</h3>
+
+                <p>Vibrant creative poster design.</p>
+
+                <div class="price">Rs. 600+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Creative%20Poster%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Poster 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/poster-4.jfif"
+                    alt="Creative Poster 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Creative Poster 4</h3>
+
+                <p>Minimal professional poster design.</p>
+
+                <div class="price">Rs. 700+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Creative%20Poster%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CUSTOM WALLPAPERS
+===================================================== -->
+
+<section class="category-section" id="wallpapers">
+
+    <div class="category-title">
+
+        <h2>
+            <span>Custom Wallpaper</span> Designs
+        </h2>
+
+        <a href="wallpaper.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- Wallpaper 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/wallpaper-1.jfif"
+                    alt="Custom Wallpaper 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Cyberpunk Wallpaper</h3>
+
+                <p>Futuristic neon digital wallpaper.</p>
+
+                <div class="price">Rs. 250+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Custom%20Wallpaper%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Wallpaper 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/wallpaper-2.jfif"
+                    alt="Custom Wallpaper 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Luxury Black & Gold</h3>
+
+                <p>Premium luxury digital wallpaper.</p>
+
+                <div class="price">Rs. 300+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Custom%20Wallpaper%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+            </div>
+
+        </div>
+
+
+        <!-- Wallpaper 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/wallpaper-3.jfif"
+                    alt="Custom Wallpaper 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Futuristic Blue</h3>
+
+                <p>Modern blue abstract wallpaper.</p>
+
+                <div class="price">Rs. 250+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Custom%20Wallpaper%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Wallpaper 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/wallpaper-4.jfif"
+                    alt="Custom Wallpaper 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Dark Galaxy</h3>
+
+                <p>Premium cosmic digital wallpaper.</p>
+
+                <div class="price">Rs. 300+</div>
+
+               <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Custom%20Wallpaper%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a> 
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SOCIAL MEDIA POSTS
+===================================================== -->
+
+<section class="category-section" id="social">
+
+    <div class="category-title">
+
+        <h2>
+            <span>Social Media</span> Posts
+        </h2>
+
+        <a href="social.html">
+            VIEW CATEGORY →
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- Social 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/social-1.jfif"
+                    alt="Social Media Post 1"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Social Media Post 1</h3>
+
+                <p>Professional promotional social media design.</p>
+
+                <div class="price">Rs. 400+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Social%20Media%20Post%201."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Social 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/social-2.jfif"
+                    alt="Social Media Post 2"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Social Media Post 2</h3>
+
+                <p>Modern business social media design.</p>
+
+                <div class="price">Rs. 450+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Social%20Media%20Post%202."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Social 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/social-3.jfif"
+                    alt="Social Media Post 3"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Social Media Post 3</h3>
+
+                <p>Creative and vibrant social media graphic.</p>
+
+                <div class="price">Rs. 500+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Social%20Media%20Post%203."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Social 4 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img
+                    src="images/social-4.jfif"
+                    alt="Social Media Post 4"
+                >
+
+            </div>
+
+            <div class="product-content">
+
+                <h3>Social Media Post 4</h3>
+
+                <p>Minimal premium social media design.</p>
+
+                <div class="price">Rs. 550+</div>
+
+                <a href="https://wa.me/923216374069?text=Hello%20AI%20DESIGN%20STUDIO%2C%20I%20want%20to%20order%20Social%20Media%20Post%204."
+   class="order-btn"
+   target="_blank">
+    ORDER NOW
+</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+</body>
+
+</html>
